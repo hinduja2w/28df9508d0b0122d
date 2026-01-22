@@ -1,0 +1,234 @@
+[Script Info]
+Title: English (US)
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.33,0:00:25.20,Default,,0,0,0,,Anyone here who is not\Nfollowing this animation?
+Dialogue: 0,0:00:31.87,0:00:35.04,Default,,0,0,0,,Welcome to the Songhai\NSpiritual Sword Art Assembly.
+Dialogue: 0,0:00:35.04,0:00:36.54,Default,,0,0,0,,{\an8}"SWORD"
+Dialogue: 0,0:00:38.00,0:00:40.79,Default,,0,0,0,,Students from all the major\Nfactions in Songhai are invited
+Dialogue: 0,0:00:40.79,0:00:43.70,Default,,0,0,0,,to exhibit their unique sword skills.
+Dialogue: 0,0:00:44.41,0:00:45.87,Default,,0,0,0,,Log on to the webcast\Nsection of Bilibili,
+Dialogue: 0,0:00:45.87,0:00:47.04,Default,,0,0,0,,give your bullet comments,
+Dialogue: 0,0:00:47.04,0:00:49.54,Default,,0,0,0,,and you are eligible for\Na lucky draw for the prizes.
+Dialogue: 0,0:00:49.54,0:00:53.08,Default,,0,0,0,,Now let's have the five\Nswordsmanship masters.
+Dialogue: 0,0:00:53.08,0:00:57.95,Default,,0,0,0,,Master No. 1 is the hero of Songhai,\Ncaptain of the Seven-Star Squad,
+Dialogue: 0,0:00:57.95,0:01:01.29,Default,,0,0,0,,swordsmanship master Zhuo Yi.
+Dialogue: 0,0:01:01.29,0:01:04.37,Default,,0,0,0,,Then we have the highly experienced\Nteacher of distinctions from Faction 59,
+Dialogue: 0,0:01:04.37,0:01:05.83,Default,,0,0,0,,Instructor Xie.
+Dialogue: 0,0:01:08.70,0:01:11.45,Default,,0,0,0,,The last two are the\Nwell-known sword dance team
+Dialogue: 0,0:01:11.45,0:01:15.45,Default,,0,0,0,,most popular in the cultivation section\Nof Bilibili, Ling Yuan and Hanser.
+Dialogue: 0,0:01:22.16,0:01:23.91,Default,,0,0,0,,Sword cultivation in\Nancient times took power
+Dialogue: 0,0:01:23.91,0:01:26.25,Default,,0,0,0,,as the sole standard\Nto rank spiritual swords.
+Dialogue: 0,0:01:26.25,0:01:28.04,Default,,0,0,0,,But in peacetime,
+Dialogue: 0,0:01:28.04,0:01:30.87,Default,,0,0,0,,we don't have to fight\Nwith our swords anymore.
+Dialogue: 0,0:01:30.87,0:01:33.91,Default,,0,0,0,,So, this program is not a\Ncontest of the power of swords,
+Dialogue: 0,0:01:33.91,0:01:37.12,Default,,0,0,0,,but an opportunity to find\Nthe art and beauty in swords.
+Dialogue: 0,0:01:37.12,0:01:38.91,Default,,0,0,0,,What's more,\Nthe organizer of this assembly
+Dialogue: 0,0:01:38.91,0:01:41.70,Default,,0,0,0,,has prepared handsome\Nprizes for the viewers.
+Dialogue: 0,0:01:41.70,0:01:45.45,Default,,0,0,0,,The first prize is the ticket\Nfor a ride to Fort Skyloop.
+Dialogue: 0,0:01:45.45,0:01:48.16,Default,,0,0,0,,So, be interactive.
+Dialogue: 0,0:01:48.16,0:01:50.00,Default,,0,0,0,,All right, so much for\Nthe commercial break.
+Dialogue: 0,0:01:50.00,0:01:52.58,Default,,0,0,0,,Now let's have the first practitioner,
+Dialogue: 0,0:01:52.58,0:01:54.50,Default,,0,0,0,,someone who has been\Nmost talked about these days.
+Dialogue: 0,0:01:54.50,0:01:55.54,Default,,0,0,0,,The girl at the center of attention,
+Dialogue: 0,0:01:55.54,0:01:57.45,Default,,0,0,0,,the daughter of the Flower\NFruit Water Curtain Group,
+Dialogue: 0,0:01:57.45,0:01:59.29,Default,,0,0,0,,Sun Rong.
+Dialogue: 0,0:02:13.75,0:02:19.75,Default,,0,0,0,,{\an8}"Adapted from the story of the same\Ntitle by author Ku Xuan from\NChinese Qidian Website of Yuewen Group"\N"The Daily Life of the Immortal King"
+Dialogue: 0,0:03:44.08,0:03:47.00,Default,,0,0,0,,{\an8}"The Daily Life of the Immortal King\NSeason 2"
+Dialogue: 0,0:03:47.16,0:03:50.58,Default,,0,0,0,,{\an8}"Episode Eight:\NA Sword Dance Of The Five Elements"
+Dialogue: 0,0:03:55.16,0:03:57.37,Default,,0,0,0,,Dear instructors,
+Dialogue: 0,0:03:57.37,0:04:00.12,Default,,0,0,0,,I am Sun Rong\Nfrom Songhai Faction 60.
+Dialogue: 0,0:04:00.12,0:04:01.79,Default,,0,0,0,,Miss Bankruptcy,
+Dialogue: 0,0:04:01.79,0:04:05.95,Default,,0,0,0,,at the sword competition last year, quite\Na number of your swords were damaged.
+Dialogue: 0,0:04:05.95,0:04:09.04,Default,,0,0,0,,You even sacrificed your\Nsword spirit in order to win.
+Dialogue: 0,0:04:09.04,0:04:10.16,Default,,0,0,0,,You are right.
+Dialogue: 0,0:04:10.16,0:04:13.25,Default,,0,0,0,,That's why I've been practicing\Nvery hard to improve my skills.
+Dialogue: 0,0:04:13.25,0:04:15.70,Default,,0,0,0,,The reason I come onto this stage\Nis to have the dear instructors
+Dialogue: 0,0:04:15.70,0:04:17.00,Default,,0,0,0,,give me some enlightenment\Non my sword skills
+Dialogue: 0,0:04:17.00,0:04:18.37,Default,,0,0,0,,so that I can challenge myself.
+Dialogue: 0,0:04:18.37,0:04:20.91,Default,,0,0,0,,Good. Very spirited.
+Dialogue: 0,0:04:20.91,0:04:22.79,Default,,0,0,0,,What are you going to show us?
+Dialogue: 0,0:04:22.79,0:04:26.91,Default,,0,0,0,,The Sun's ancestral sword skill,\NOcean Dance.
+Dialogue: 0,0:04:38.45,0:04:39.33,Default,,0,0,0,,This is...
+Dialogue: 0,0:04:39.33,0:04:41.66,Default,,0,0,0,,This is... a group\Ndance of spiritual swords.
+Dialogue: 0,0:04:41.66,0:04:44.12,Default,,0,0,0,,She can control over\Na dozen spiritual swords
+Dialogue: 0,0:04:44.12,0:04:46.75,Default,,0,0,0,,to perform such an\Nelegant sword dance.
+Dialogue: 0,0:04:46.75,0:04:49.25,Default,,0,0,0,,The Sun's ancestral sword\Nskill deserves its fame.
+Dialogue: 0,0:04:49.25,0:04:50.41,Default,,0,0,0,,It does have something special.
+Dialogue: 0,0:05:19.08,0:05:21.20,Default,,0,0,0,,Look out!
+Dialogue: 0,0:05:30.58,0:05:32.79,Default,,0,0,0,,Are you all right, Kang?
+Dialogue: 0,0:05:32.79,0:05:34.25,Default,,0,0,0,,I was so scared.
+Dialogue: 0,0:05:37.37,0:05:40.83,Default,,0,0,0,,Miss Sun, it is dangerous to try\Nto control so many swords at a time.
+Dialogue: 0,0:05:40.83,0:05:43.33,Default,,0,0,0,,Please do what you can manage.
+Dialogue: 0,0:05:43.33,0:05:45.25,Default,,0,0,0,,Is that all she's got?
+Dialogue: 0,0:05:45.25,0:05:47.00,Default,,0,0,0,,That was embarrassing.
+Dialogue: 0,0:05:48.08,0:05:49.50,Default,,0,0,0,,Typical of the Sun's.
+Dialogue: 0,0:05:49.50,0:05:51.04,Default,,0,0,0,,Is that it?
+Dialogue: 0,0:05:51.04,0:05:52.87,Default,,0,0,0,,{\an8}"SWORD"
+Dialogue: 0,0:05:51.04,0:05:52.87,Default,,0,0,0,,We appreciate the show\Nthat Miss Sun presented,
+Dialogue: 0,0:05:52.87,0:05:54.41,Default,,0,0,0,,{\an8}"SWORD"
+Dialogue: 0,0:05:52.87,0:05:54.41,Default,,0,0,0,,although there was a little accident.
+Dialogue: 0,0:05:54.41,0:05:58.66,Default,,0,0,0,,Let's go on with the webcast\Nand have our next performers.
+Dialogue: 0,0:05:58.66,0:06:02.50,Default,,0,0,0,,--My 5-year-old niece would've\Nplayed better than she did.\N--Are you all right, Sister Sun?
+Dialogue: 0,0:06:02.50,0:06:05.62,Default,,0,0,0,,I'm very sorry that\Nwas a faulty performance.
+Dialogue: 0,0:06:05.62,0:06:07.12,Default,,0,0,0,,Without my sword spirit,
+Dialogue: 0,0:06:07.12,0:06:09.20,Default,,0,0,0,,I can't achieve anything.
+Dialogue: 0,0:06:09.20,0:06:11.08,Default,,0,0,0,,Sister Sun,
+Dialogue: 0,0:06:11.08,0:06:12.75,Default,,0,0,0,,why don't you bring your\Nsword to my shop tomorrow?
+Dialogue: 0,0:06:12.75,0:06:14.75,Default,,0,0,0,,I'll calibrate it for you.
+Dialogue: 0,0:06:16.12,0:06:18.29,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:06:18.29,0:06:19.66,Default,,0,0,0,,That was not your fault.
+Dialogue: 0,0:06:24.20,0:06:25.75,Default,,0,0,0,,It happened so fast that\NI failed to cut to commercials.
+Dialogue: 0,0:06:25.75,0:06:27.87,Default,,0,0,0,,Operation team, post a\Nblog message to say sorry.
+Dialogue: 0,0:06:27.87,0:06:28.70,Default,,0,0,0,,Wait a minute.
+Dialogue: 0,0:06:28.70,0:06:30.62,Default,,0,0,0,,After the accident, the ratings of\Nthe webcast have been rising.
+Dialogue: 0,0:06:30.62,0:06:32.16,Default,,0,0,0,,{\an8}"Spiritual Energy Index"
+Dialogue: 0,0:06:30.62,0:06:32.16,Default,,0,0,0,,After the accident, the ratings of\Nthe webcast have been rising.
+Dialogue: 0,0:06:32.95,0:06:34.58,Default,,0,0,0,,What?
+Dialogue: 0,0:06:34.58,0:06:36.95,Default,,0,0,0,,I had thought nobody would\Nwant to watch programs of arts.
+Dialogue: 0,0:06:36.95,0:06:39.08,Default,,0,0,0,,The Spiritual Energy Index is soaring.
+Dialogue: 0,0:06:39.08,0:06:40.12,Default,,0,0,0,,{\an8}"Spiritual Energy Index"
+Dialogue: 0,0:06:40.12,0:06:42.54,Default,,0,0,0,,{\an8}"Spiritual Energy Index"
+Dialogue: 0,0:06:40.12,0:06:42.54,Default,,0,0,0,,That was a blessing in disguise.
+Dialogue: 0,0:06:42.54,0:06:44.45,Default,,0,0,0,,Go on with the webcast. Go on.
+Dialogue: 0,0:06:48.37,0:06:50.12,Default,,0,0,0,,Foolish mankind.
+Dialogue: 0,0:06:54.33,0:06:55.70,Default,,0,0,0,,Biased points of view.
+Dialogue: 0,0:06:55.70,0:06:59.37,Default,,0,0,0,,Doesn't deserve its fame.\NAttempted murder is arrestable.
+Dialogue: 0,0:06:59.37,0:07:02.41,Default,,0,0,0,,--You'll all be finished.\NMiss Sun is the best.\N--We appreciate the show\Nthat Miss Sun presented,
+Dialogue: 0,0:07:02.41,0:07:04.08,Default,,0,0,0,,although there was a little accident.
+Dialogue: 0,0:07:04.08,0:07:05.04,Default,,0,0,0,,Let's go on with the webcast
+Dialogue: 0,0:07:05.04,0:07:09.91,Default,,0,0,0,,and have our next performers,\Nalso from Faction 60, an elite duo.
+Dialogue: 0,0:07:18.75,0:07:20.66,Default,,0,0,0,,{\an8}"Chen Chao"       "Guo Hao"
+Dialogue: 0,0:07:20.66,0:07:23.95,Default,,0,0,0,,May I ask you, sword practitioners,\Nwhy you come onto this stage?
+Dialogue: 0,0:07:23.95,0:07:25.95,Default,,0,0,0,,Do you want to challenge\Nyourselves as well?
+Dialogue: 0,0:07:25.95,0:07:29.70,Default,,0,0,0,,No, we just want to present a little show.
+Dialogue: 0,0:07:30.83,0:07:33.20,Default,,0,0,0,,We have a fellow practitioner
+Dialogue: 0,0:07:33.20,0:07:35.25,Default,,0,0,0,,who has run into great\Ndifficulties in her life.
+Dialogue: 0,0:07:35.25,0:07:37.75,Default,,0,0,0,,She always tries to\Nput on a smiling face,
+Dialogue: 0,0:07:37.75,0:07:41.58,Default,,0,0,0,,but we know what kind of\Npressure she is really under.
+Dialogue: 0,0:07:44.25,0:07:47.29,Default,,0,0,0,,We are sorry we cannot help\Nyou overcome the difficulties.
+Dialogue: 0,0:07:47.29,0:07:49.41,Default,,0,0,0,,What we can do is bring\Nyou this little show.
+Dialogue: 0,0:07:49.41,0:07:51.58,Default,,0,0,0,,We hope you are truly happy every day.
+Dialogue: 0,0:07:51.58,0:07:53.62,Default,,0,0,0,,It is so nice to have friends like you.
+Dialogue: 0,0:07:53.62,0:07:56.16,Default,,0,0,0,,What are you going to show us?
+Dialogue: 0,0:07:56.16,0:07:58.62,Default,,0,0,0,,You must have heard of snatching\Na sharp blade with bare hand.
+Dialogue: 0,0:07:58.62,0:08:01.08,Default,,0,0,0,,But snatching a blade\Nis of very low difficulty.
+Dialogue: 0,0:08:01.08,0:08:05.37,Default,,0,0,0,,What I'm going to show you today is\Nsnatching a sword with bare hand.
+Dialogue: 0,0:08:06.50,0:08:08.62,Default,,0,0,0,,It is the year 4396 already,
+Dialogue: 0,0:08:08.62,0:08:11.00,Default,,0,0,0,,and you are still playing\Nthis tired old trick?
+Dialogue: 0,0:08:11.00,0:08:13.58,Default,,0,0,0,,I'm not going to simply\Nsnatch a sword with bare hand.
+Dialogue: 0,0:08:13.58,0:08:16.79,Default,,0,0,0,,I'm going to do that blindfolded.
+Dialogue: 0,0:08:23.25,0:08:25.54,Default,,0,0,0,,--Are you kidding me?\N--Go for it.
+Dialogue: 0,0:08:27.66,0:08:30.37,Default,,0,0,0,,This golden spiritual body\Nis a buddha-like sword spirit.
+Dialogue: 0,0:08:30.37,0:08:33.54,Default,,0,0,0,,He can't summon\Na complete sword spirit.
+Dialogue: 0,0:08:33.54,0:08:36.91,Default,,0,0,0,,Just two arms of it.\NWhat is there to show off?
+Dialogue: 0,0:08:36.91,0:08:38.70,Default,,0,0,0,,Are you ready, Chen Chao?
+Dialogue: 0,0:09:03.29,0:09:05.20,Default,,0,0,0,,Dear instructors and viewers,
+Dialogue: 0,0:09:05.20,0:09:08.16,Default,,0,0,0,,that was Chen Chao's\Ndemonstration of his Iron Head.
+Dialogue: 0,0:09:11.54,0:09:14.50,Default,,0,0,0,,Brother Chen Chao's\NIron Head is so powerful.
+Dialogue: 0,0:09:15.79,0:09:18.04,Default,,0,0,0,,{\an8}"thick guys' weird behaviors\Nsnatching a sharp blade\Nwith bare hand turned iron head"
+Dialogue: 0,0:09:23.00,0:09:24.00,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:09:24.00,0:09:26.12,Default,,0,0,0,,The number of online viewers\Nhas gone over one million.
+Dialogue: 0,0:09:26.12,0:09:28.91,Default,,0,0,0,,The Spiritual Energy Index\Nhas broken the platform record.
+Dialogue: 0,0:09:30.00,0:09:31.75,Default,,0,0,0,,A little more,
+Dialogue: 0,0:09:31.75,0:09:35.00,Default,,0,0,0,,and I'll have collected\Nenough spiritual energy.
+Dialogue: 0,0:09:37.04,0:09:40.00,Default,,0,0,0,,We appreciate the surprise show\Nthat the elite duo presented.
+Dialogue: 0,0:09:40.00,0:09:42.45,Default,,0,0,0,,Now let's have our next performer,
+Dialogue: 0,0:09:42.45,0:09:46.00,Default,,0,0,0,,Yisha Bei from Songhai Faction 59.
+Dialogue: 0,0:09:59.70,0:10:00.79,Default,,0,0,0,,This is a sword formation.
+Dialogue: 0,0:10:00.79,0:10:02.04,Default,,0,0,0,,These hundreds,
+Dialogue: 0,0:10:02.04,0:10:04.04,Default,,0,0,0,,no, thousands of flying swords
+Dialogue: 0,0:10:04.04,0:10:06.33,Default,,0,0,0,,are all under micro control.
+Dialogue: 0,0:10:06.33,0:10:09.12,Default,,0,0,0,,This is a time of scientific cultivation.
+Dialogue: 0,0:10:09.12,0:10:11.12,Default,,0,0,0,,Enhanced with body control systems,\Nit is not a problem anymore
+Dialogue: 0,0:10:11.12,0:10:13.95,Default,,0,0,0,,to control thousands of\Nspiritual swords simultaneously.
+Dialogue: 0,0:10:14.50,0:10:16.12,Default,,0,0,0,,Time has changed.
+Dialogue: 0,0:10:16.12,0:10:18.08,Default,,0,0,0,,If you practice flying\Nsword skills in the old way,
+Dialogue: 0,0:10:18.08,0:10:21.41,Default,,0,0,0,,controlling tens of swords\Nwould have hit the upper limit.
+Dialogue: 0,0:10:22.20,0:10:23.95,Default,,0,0,0,,We are back, Sister Sun.
+Dialogue: 0,0:10:26.12,0:10:27.50,Default,,0,0,0,,Chen Chao...
+Dialogue: 0,0:10:27.50,0:10:29.58,Default,,0,0,0,,Is he alive?
+Dialogue: 0,0:10:29.58,0:10:31.70,Default,,0,0,0,,Don't worry.\NThe doctor has checked him out.
+Dialogue: 0,0:10:31.70,0:10:32.79,Default,,0,0,0,,He is alive.
+Dialogue: 0,0:10:32.79,0:10:33.87,Default,,0,0,0,,Thank you all.
+Dialogue: 0,0:10:33.87,0:10:35.33,Default,,0,0,0,,I was...
+Dialogue: 0,0:10:35.33,0:10:36.66,Default,,0,0,0,,Don't be stupid.
+Dialogue: 0,0:10:36.66,0:10:38.75,Default,,0,0,0,,Are you in a better\Nframe of mind now?
+Dialogue: 0,0:10:41.00,0:10:44.16,Default,,0,0,0,,Where is Wang Ling and Xiaoyu?
+Dialogue: 0,0:10:44.16,0:10:48.00,Default,,0,0,0,,We appreciate the fabulous show that Yisha\NBei of Songhai Faction 59 brought us.
+Dialogue: 0,0:10:48.00,0:10:51.12,Default,,0,0,0,,Now the last performer of the day,
+Dialogue: 0,0:10:51.12,0:10:55.33,Default,,0,0,0,,from Faction 60, Lin Xiaoyu.
+Dialogue: 0,0:11:02.54,0:11:04.87,Default,,0,0,0,,She is... Lin Xiaoyu?
+Dialogue: 0,0:11:07.70,0:11:11.95,Default,,0,0,0,,Sister Lin without\Nher glasses is so beautiful.
+Dialogue: 0,0:11:11.95,0:11:14.00,Default,,0,0,0,,What a beauty!
+Dialogue: 0,0:11:19.66,0:11:21.20,Default,,0,0,0,,She's killing me.
+Dialogue: 0,0:11:22.79,0:11:24.75,Default,,0,0,0,,Beautiful.
+Dialogue: 0,0:11:24.75,0:11:27.50,Default,,0,0,0,,I like her.
+Dialogue: 0,0:11:27.50,0:11:29.75,Default,,0,0,0,,I love this goddess.
+Dialogue: 0,0:11:57.04,0:11:59.00,Default,,0,0,0,,This girl is lovely.
+Dialogue: 0,0:11:59.00,0:12:01.70,Default,,0,0,0,,--I like her so much.\N--Who is this Lin?
+Dialogue: 0,0:12:12.04,0:12:14.08,Default,,0,0,0,,Five hundred million\Nviewers online now.
+Dialogue: 0,0:12:14.08,0:12:15.66,Default,,0,0,0,,A record high in human history.
+Dialogue: 0,0:12:18.50,0:12:22.87,Default,,0,0,0,,Now, begins my plan.
+Dialogue: 0,0:12:41.95,0:12:44.33,Default,,0,0,0,,The tree burns so brightly.
+Dialogue: 0,0:12:44.33,0:12:47.50,Default,,0,0,0,,Something is not right.\NSister Lin is circling around again.
+Dialogue: 0,0:12:57.37,0:12:58.79,Default,,0,0,0,,No.
+Dialogue: 0,0:13:50.62,0:13:53.04,Default,,0,0,0,,Using skills of the wood\Nelement to alter the setting
+Dialogue: 0,0:13:53.04,0:13:54.83,Default,,0,0,0,,and create dreamy stage effects.
+Dialogue: 0,0:13:54.83,0:13:57.41,Default,,0,0,0,,Then burn it all.
+Dialogue: 0,0:13:57.41,0:13:59.91,Default,,0,0,0,,New vitality is\Ngenerated after the fire.
+Dialogue: 0,0:13:59.91,0:14:02.00,Default,,0,0,0,,A sword dance employing\Nall the five elements.
+Dialogue: 0,0:14:02.00,0:14:03.12,Default,,0,0,0,,If I'm not mistaken,
+Dialogue: 0,0:14:03.12,0:14:07.00,Default,,0,0,0,,the sword dance must\Nbe Rebirth from Ashes.
+Dialogue: 0,0:14:07.00,0:14:12.08,Default,,0,0,0,,That's why she's a genius girl\Nonce in a thousand years.
+Dialogue: 0,0:14:22.08,0:14:24.45,Default,,0,0,0,,The most fabulous stage plan!
+Dialogue: 0,0:14:24.45,0:14:26.58,Default,,0,0,0,,{\an8}"What just happened?"\N"I call it"\N"The Best"
+Dialogue: 0,0:14:27.08,0:14:29.91,Default,,0,0,0,,One billion. One billion.
+Dialogue: 0,0:14:29.91,0:14:31.20,Default,,0,0,0,,What just happened?
+Dialogue: 0,0:14:35.08,0:14:37.66,Default,,0,0,0,,Thanks to the\Ncontributions of all students,
+Dialogue: 0,0:14:37.66,0:14:42.91,Default,,0,0,0,,I have collected the 1 billion spiritual\Nenergy I need to power my magic.
+Dialogue: 0,0:14:43.58,0:14:46.66,Default,,0,0,0,,Watch my Ultimate Control.
+Dialogue: 0,0:15:13.79,0:15:16.29,Default,,0,0,0,,{\an8}"Songhai Department Store"
+Dialogue: 0,0:15:20.29,0:15:22.54,Default,,0,0,0,,It took me great endeavors
+Dialogue: 0,0:15:22.54,0:15:27.16,Default,,0,0,0,,to collect one billion spiritual energy to\Ntrigger this world-class Ultimate Control.
+Dialogue: 0,0:15:27.16,0:15:32.70,Default,,0,0,0,,Now all human beings worldwide\Nare puppets under my control.
+Dialogue: 0,0:15:32.70,0:15:37.16,Default,,0,0,0,,It is a shame that\Nyou are not able to hear
+Dialogue: 0,0:15:37.16,0:15:39.70,Default,,0,0,0,,such a genius scheme of mine.
+Dialogue: 0,0:15:39.70,0:15:40.70,Default,,0,0,0,,Excuse me.
+Dialogue: 0,0:15:40.70,0:15:42.91,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:15:42.91,0:15:44.83,Default,,0,0,0,,How did the two of\Nyou escape my control?
+Dialogue: 0,0:15:44.83,0:15:47.08,Default,,0,0,0,,Because your magic formation\Nhas lost its effect.
+Dialogue: 0,0:15:48.25,0:15:49.25,Default,,0,0,0,,How?
+Dialogue: 0,0:15:49.25,0:15:50.50,Default,,0,0,0,,That's impossible.
+Dialogue: 0,0:15:50.50,0:15:51.70,Default,,0,0,0,,It's such a big formation.
+Dialogue: 0,0:15:51.70,0:15:53.37,Default,,0,0,0,,How can you possibly wreck it?
+Dialogue: 0,0:15:53.37,0:15:56.79,Default,,0,0,0,,I simply moved the position\Nof the key 2 meters forward.
+Dialogue: 0,0:15:59.33,0:16:00.95,Default,,0,0,0,,{\an8}"SUN"
+Dialogue: 0,0:16:05.54,0:16:10.45,Default,,0,0,0,,{\an8}"SUN"
+Dialogue: 0,0:16:12.08,0:16:13.83,Default,,0,0,0,,Who the hell are you?
+Dialogue: 0,0:16:13.83,0:16:16.25,Default,,0,0,0,,How did you know my plan?
+Dialogue: 0,0:16:17.66,0:16:19.25,Default,,0,0,0,,Damn you.
+Dialogue: 0,0:16:19.25,0:16:21.41,Default,,0,0,0,,Now I have to do it the violent way.
+Dialogue: 0,0:16:36.00,0:16:37.41,Default,,0,0,0,,Thank you for saving me, mini-TV.
+Dialogue: 0,0:16:37.41,0:16:38.54,Default,,0,0,0,,Wait.
+Dialogue: 0,0:16:38.54,0:16:39.79,Default,,0,0,0,,Something is wrong with the mini-TV.
+Dialogue: 0,0:16:56.16,0:16:57.20,Default,,0,0,0,,Wait a minute.
+Dialogue: 0,0:16:57.20,0:16:59.70,Default,,0,0,0,,I can't release the Ultimate Control.
+Dialogue: 0,0:17:00.95,0:17:03.04,Default,,0,0,0,,It is not the Ultimate Control alone.
+Dialogue: 0,0:17:03.04,0:17:06.16,Default,,0,0,0,,It is mixed with demon spirit and\Nhas taken command of their senses.
+Dialogue: 0,0:17:06.16,0:17:08.41,Default,,0,0,0,,These people are not\Ncommon puppets now.
+Dialogue: 0,0:17:08.41,0:17:10.04,Default,,0,0,0,,They are...
+Dialogue: 0,0:17:10.04,0:17:12.12,Default,,0,0,0,,...self-moving evil dummies.
+
